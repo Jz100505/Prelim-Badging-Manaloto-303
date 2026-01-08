@@ -1,0 +1,73 @@
+<section class="hero-container">
+  <div class="glow-effect"></div>
+
+  <div class="hero-content">
+
+    <div class="text-column">
+      <span class="eyebrow">Bridging Science & Society</span>
+      <h1>
+        Connecting Minds,<br>
+        <span>Shaping Futures.</span>
+      </h1>
+      <p class="lead-text">
+        The premier platform for global research collaboration.
+        Join a network of visionaries dedicated to solving tomorrow's challenges through open exchange and rigorous inquiry.
+      </p>
+
+      <div class="cta-group">
+        <a routerLink="/join" class="btn btn-primary">
+          Register Now <i class="fas fa-arrow-right"></i>
+        </a>
+        <a routerLink="/about" class="btn btn-outline">
+          View Agenda
+        </a>
+      </div>
+    </div>
+
+    <div class="visual-column">
+      <div class="visual-wrapper">
+
+        <div class="planet-container">
+          <div class="planet-surface"></div>
+          <div class="orbit-ring ring-1"></div>
+          <div class="orbit-ring ring-2"></div>
+        </div>
+
+        <div class="data-core"></div>
+
+        <div class="tech-overlay">
+          <div><span style="color: #fff">></span> INITIATING SYNC...</div>
+          <div style="margin-top:0.5rem"><span style="color: #fff">></span> DATA: GLOBAL_METRICS</div>
+          <div style="margin-top:0.5rem"><span style="color: #fff">></span> STATUS: CONNECTED</div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="conference-section">
+  <div class="main-container">
+    <h2 class="section-heading">Join our research conference around the world</h2>
+    <p class="section-subheading">Connecting global minds in key locations worldwide.</p>
+
+    <div class="country-grid">
+      <div
+        class="country-card"
+        *ngFor="let loc of conferenceLocations; let i = index"
+        [class.expanded]="expandedIndex === i"
+      >
+        <div class="country-name">{{ loc.name }}</div>
+
+        <button class="expand-btn" (click)="toggleDetails(i)">
+          {{ expandedIndex === i ? 'Collapse' : 'Expand' }}
+        </button>
+
+        <div class="description-box">
+          {{ loc.description }}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

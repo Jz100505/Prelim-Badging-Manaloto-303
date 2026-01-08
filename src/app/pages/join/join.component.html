@@ -1,0 +1,82 @@
+<section class="join-container">
+  <div class="glow-blob"></div>
+  <div class="glow-blob-2"></div>
+
+  <div class="content-wrapper">
+
+    <div class="text-column">
+      <h1>Join the <br><span class="highlight">Global Network.</span></h1>
+      <p class="lead">
+        Connect with over 50,000 scholars and industry pioneers.
+        Gain access to exclusive journals, upcoming summits, and grant opportunities.
+      </p>
+
+      <ul class="benefits-list">
+        <li>
+          <i class="fas fa-check"></i>
+          <span>Access to Digital Research Library</span>
+        </li>
+        <li>
+          <i class="fas fa-check"></i>
+          <span>Priority Conference Registration</span>
+        </li>
+        <li>
+          <i class="fas fa-check"></i>
+          <span>Submit Papers for Peer Review</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="form-column">
+      <div class="join-card">
+        <form (ngSubmit)="submitForm()">
+
+          <div class="form-group">
+            <label for="name">Full Name / Title</label>
+            <input
+              type="text"
+              id="name"
+              class="form-control"
+              placeholder="e.g. Dr. Sarah Chen"
+              [(ngModel)]="formData.firstName"
+              name="firstName"
+              required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Institutional Email</label>
+            <input
+              type="email"
+              id="email"
+              class="form-control"
+              placeholder="sarah@university.edu"
+              [(ngModel)]="formData.email"
+              name="email"
+              required>
+          </div>
+
+          <div class="form-group">
+            <label for="interest">Primary Role</label>
+            <select
+              id="interest"
+              class="form-control"
+              [(ngModel)]="formData.interest"
+              name="interest">
+              <option value="" disabled selected>Select your affiliation</option>
+              <option value="researcher">Academic Researcher</option>
+              <option value="student">PhD / Graduate Student</option>
+              <option value="industry">Industry Professional</option>
+              <option value="press">Media / Press</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn-submit">
+            Submit Registration
+          </button>
+
+        </form>
+      </div>
+    </div>
+
+  </div>
+</section>

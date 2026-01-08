@@ -1,0 +1,28 @@
+<section class="partners-container">
+  <div class="bg-glow"></div>
+
+  <div class="header-section">
+    <h1>Strategic <span class="highlight">Collaborators</span></h1>
+    <p class="subtitle">
+      Supported by leading academic institutions, technology pioneers, and global funding bodies dedicated to scientific advancement.
+    </p>
+  </div>
+
+  <div class="partners-grid">
+    <div
+      class="partner-card"
+      *ngFor="let p of partners"
+      [ngClass]="getTierClass(p.level)"
+    >
+      <span class="tier-badge">{{ p.level }} Sponsor</span>
+
+      <h3 class="partner-name">{{ p.name }}</h3>
+
+      <div class="separator"></div>
+
+      <a [href]="p.url" target="_blank" class="view-btn">
+        View Website <i class="fas fa-external-link-alt"></i>
+      </a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,67 @@
+<section class="about-container">
+  <div class="ambient-glow"></div>
+
+  <div class="header-section">
+    <h1>Driven by <span class="highlight">Discovery</span>.</h1>
+    <p class="lead-text">
+      We are a consortium of scholars, scientists, and industry leaders dedicated to the open exchange of ideas.
+      Our mission is to accelerate breakthroughs through rigorous debate and collaborative inquiry.
+    </p>
+  </div>
+
+  <div class="values-grid">
+    <div class="value-card">
+      <div class="icon-box">
+        <i class="fas fa-university"></i>
+      </div>
+      <h3>Academic Rigor</h3>
+      <p>
+        We uphold the highest standards of peer review. Every paper, presentation, and panel
+        is vetted to ensure it contributes meaningful value to the global body of knowledge.
+      </p>
+    </div>
+
+    <div class="value-card">
+      <div class="icon-box">
+        <i class="fas fa-globe"></i>
+      </div>
+      <h3>Global Perspective</h3>
+      <p>
+        Innovation knows no borders. We actively bridge the gap between Eastern and Western
+        scientific communities, fostering a truly universal dialogue on the future.
+      </p>
+    </div>
+
+    <div class="value-card">
+      <div class="icon-box">
+        <i class="fas fa-lightbulb"></i>
+      </div>
+      <h3>Interdisciplinary</h3>
+      <p>
+        The biggest challenges require diverse solutions. We create a unique ecosystem where
+        technology meets biology, ethics, and engineering.
+      </p>
+    </div>
+  </div>
+
+  <div class="legacy-section">
+    <button
+      class="toggle-btn"
+      [class.active]="showMore"
+      (click)="toggleText()">
+      <span>{{ showMore ? 'Close History' : 'Read Our History' }}</span>
+      <i class="fas" [class.fa-chevron-up]="showMore" [class.fa-chevron-down]="!showMore"></i>
+    </button>
+
+    @if (showMore) {
+      <div class="hidden-content">
+        <h3>From Symposium to Summit</h3>
+        <p>
+          Founded in 2015 as a small gathering of researchers in a university lecture hall,
+          we have grown into a premier international organization. What started as a local initiative
+          to share data has evolved into a global platform influencing policy, education, and technological adoption worldwide.
+        </p>
+      </div>
+    }
+  </div>
+</section>

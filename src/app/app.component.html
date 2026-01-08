@@ -1,0 +1,42 @@
+<nav class="navbar">
+  <a routerLink="/" class="navbar-brand" (click)="closeMenu()">
+    Research Conferences
+  </a>
+
+  <button class="mobile-toggle" (click)="toggleMenu()" aria-label="Toggle navigation">
+    <span class="icon" *ngIf="!isMenuOpen">☰</span>
+    <span class="icon" *ngIf="isMenuOpen">✕</span>
+  </button>
+
+  <ul class="navbar-nav" [class.open]="isMenuOpen">
+    <li class="nav-item">
+      <a routerLink="/"
+         routerLinkActive="active-link"
+         [routerLinkActiveOptions]="{exact: true}"
+         class="nav-link"
+         (click)="closeMenu()">Home</a>
+    </li>
+    <li class="nav-item">
+      <a routerLink="/partners"
+         routerLinkActive="active-link"
+         class="nav-link"
+         (click)="closeMenu()">Partners</a>
+    </li>
+    <li class="nav-item">
+      <a routerLink="/about"
+         routerLinkActive="active-link"
+         class="nav-link"
+         (click)="closeMenu()">About</a>
+    </li>
+    <li class="nav-item">
+      <a routerLink="/join"
+         routerLinkActive="active-link"
+         class="nav-link"
+         (click)="closeMenu()">Join Us</a>
+    </li>
+  </ul>
+</nav>
+
+<div class="content-wrapper">
+  <router-outlet></router-outlet>
+</div>
